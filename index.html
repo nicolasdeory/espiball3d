@@ -1,0 +1,108 @@
+<html>
+    <head>
+        <script src="three.min.js"></script>
+        <script
+            src="https://code.jquery.com/jquery-3.2.1.min.js"
+            integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+            crossorigin="anonymous"></script>
+        <script src="https://code.createjs.com/soundjs-0.6.2.min.js"></script>
+        <script src="dat.gui.min.js"></script>
+        <script src="PointerLockControls.js"></script>
+        <script src="OBJLoader.js"></script>
+        <script src="cannon.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/2.0.4/socket.io.js"></script>
+        <script src="tweenjs.min.js"></script>
+        <script src="stats.min.js"></script>
+        <style>
+            html, body {
+                width: 100%;
+                height: 100%;
+            }
+
+            body {
+                background-color: #ffffff;
+                margin: 0;
+                overflow: hidden;
+                font-family: arial;
+            }
+
+            #blocker {
+
+                position: absolute;
+
+                width: 100%;
+                height: 100%;
+
+                background-color: rgba(0,0,0,0.5);
+
+            }
+
+            #info {
+                text-align: center;
+                padding: 10px;
+                z-index: 10;
+                width: 100%;
+                position: absolute;
+                color:white;
+            }
+
+            #instructions {
+
+                width: 100%;
+                height: 100%;
+
+                display: -webkit-box;
+                display: -moz-box;
+                display: box;
+
+                -webkit-box-orient: horizontal;
+                -moz-box-orient: horizontal;
+                box-orient: horizontal;
+
+                -webkit-box-pack: center;
+                -moz-box-pack: center;
+                box-pack: center;
+
+                -webkit-box-align: center;
+                -moz-box-align: center;
+                box-align: center;
+
+                color: #ffffff;
+                text-align: center;
+
+                cursor: pointer;
+            }
+            #score {
+                position: absolute;
+                top:5%;
+                left:5%;
+                color: antiquewhite;
+                font-size: 40;
+                font-family: 'Trebuchet MS';
+                -moz-user-select: none;
+                -webkit-user-select: none;
+                -ms-user-select:none; 
+                user-select:none;
+                -o-user-select:none;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div id="blocker">
+                    
+            <div id="instructions">
+                <span style="font-size:30px">Click to play</span>
+                <br>
+                  (W,A,S,D = Move, MOUSE = Look, LMB - Shoot. Shoot the ball to get points!)
+            </div>      
+
+        </div>
+        <div style="position:absolute; top:49%; left:50%"><span>+</span></div>
+        <div id="score">Score: 0</div>
+        <script src="game.js"></script>
+        <canvas width="1194" height="925" style="width: 1194px; height: 925px;"></canvas>
+        
+    </body>
+</html>
+    
